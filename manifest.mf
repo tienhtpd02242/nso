@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+MIDlet-1: 148 TB2,/icon.png,GameMidlet
+MIDlet-Name: 148 TB2
+MIDlet-Version: 1.4.8
+MIDlet-Vendor: THUAN_DEN
+MicroEdition-Profile: MIDP-2.1
+MicroEdition-Configuration: CLDC-1.1
+

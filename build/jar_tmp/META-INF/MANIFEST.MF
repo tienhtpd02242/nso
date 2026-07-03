@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Ant-Version: Apache Ant 1.9.7
+Created-By: 1.8.0_202-b08 (Oracle Corporation)
+MIDlet-1: 148 TB2,/icon.png,GameMidlet
+MIDlet-Vendor: THUAN_DEN
+MIDlet-Version: 1.4.8
+MIDlet-Name: 148 TB2
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.1
+
